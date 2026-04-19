@@ -361,3 +361,6 @@ projects:
   - name: BeautifulAlgorithms.jl
     github_id: mossr/BeautifulAlgorithms.jl
     category: "ml-frameworks"
+  - name: grugbot420
+    github_id: grug-group420/grugbot420
+    category: "ml-frameworks"
